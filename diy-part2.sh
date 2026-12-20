@@ -131,8 +131,8 @@ chmod +x files/etc/uci-defaults/98-luci-lang-cn
 echo "✅ uci-defaults LuCI 默认语言 -> zh_cn"
 
 # ---- 4. 默认主题 XxStyle（97-luci-theme-default）----
-DEF_THEME_NAME='XxStyle'
-DEF_THEME_BASE='/luci-static/xxstyle'
+DEF_THEME_NAME='Argon'
+DEF_THEME_BASE='/luci-static/argon'
 cat > files/etc/uci-defaults/97-luci-theme-default <<'EOF'
 #!/bin/sh
 # 默认主题兜底 / 失效主题回退（由 diy-part2.sh 按固件实际主题生成）
